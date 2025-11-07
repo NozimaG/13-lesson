@@ -1,0 +1,38 @@
+body {
+  font-family: sans-serif;
+}
+
+.main {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.positions {
+  width: 600px;
+  height: 500px;
+  background-color: red;
+  color: white;
+  font-size: 50px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+  padding: 80px;
+  font-size: 50px;
+}
+
+.header_footer {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  font-size: 22px;
+}
+
+footer {
+  margin-top: 120px;
+}
